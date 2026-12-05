@@ -1,15 +1,15 @@
-import { StrictMode } from 'react'
-import { createRoot } from 'react-dom/client'
-import './index.css'
+import { StrictMode } from "react";
+import { createRoot } from "react-dom/client";
+import "./index.css";
+import { RouterProvider } from "react-router";
+import { AppRouter } from "./routes/app.router";
 
-createRoot(document.getElementById('root')!).render(
+createRoot(document.getElementById("root")!).render(
   <StrictMode>
-
-    <div className="flex items-center justify-center h-screen bg-gray-100">
-
-  <h1>Welcome to the Survey Web App</h1>
+    <div className="">
+      
+    <RouterProvider router={AppRouter} />
 
     </div>
-
   </StrictMode>,
-)
+);
