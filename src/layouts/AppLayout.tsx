@@ -1,4 +1,4 @@
-import { Link, Outlet } from "react-router"; // o 'react-router-dom' según tu versión
+import { Link, Outlet } from "react-router"
 
 interface Props {
   title: string;
@@ -7,7 +7,7 @@ interface Props {
 export const AppLayout = ({ title }: Props) => {
   return (
     <div className="min-h-screen flex flex-col bg-slate-50 text-slate-900">
-      {/* 1. Barra superior persistente */}
+      
       <header className="bg-indigo-900 text-white shadow-md">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between">
           <span className="text-lg font-semibold tracking-tight">{title}</span>
