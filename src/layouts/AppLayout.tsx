@@ -1,4 +1,6 @@
-import { Outlet } from "react-router"
+
+import { Link, Outlet } from "react-router"
+import { Button } from "../components/ui/button";
 
 interface Props {
   title: string;
@@ -13,12 +15,13 @@ export const AppLayout = ({ title }: Props) => {
           <span className="text-lg font-semibold tracking-tight">{title}</span>
 
           <nav className="flex gap-4 text-sm text-indigo-200">
-            {/* <NavLink to="/">Home</NavLink> */}
+            <Button variant={"default"}><Link to="/login" className="hover:text-white w-12">Log In</Link></Button>
+            <Button variant={"secondary"}><Link to="/register" className="hover:text-gray-800 w-12">Register</Link></Button>
           </nav>
         </div>
       </header>
 
-      <main className="flex-1 w-full max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6">
+      <main>
         <Outlet />
       </main>
 

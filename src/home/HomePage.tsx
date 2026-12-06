@@ -1,11 +1,16 @@
-export const HomePage = () => {
+import { Link } from "react-router"
 
+export const HomePage = () => {
     return(
-        <div>
+        <div className="flex flex-col items-center  h-screen bg-linear-to-b from-sky-400 to-sky-200">
             
-        <h1 className="text-3xl font-bold underline text-center">
-            Welcome to this app, a form based application that allows you to create, answer and manage forms. You can create your own forms, answer them and view the results of the answers.
-        </h1>
+        <p className="text-2xl font-bold">Create, share, analyze and visualize surveys with ease.</p>
+
+        <button className="cursor-pointer flex flex-col items-center justify-center bg-white mt-8 p-4 rounded-lg shadow-md hover:shadow-lg transition-shadow duration-300">
+
+        <Link to="/create" className="text-lg font-semibold text-sky-600 hover:text-sky-800">Create a Survey</Link>
+
+        </button>
 
         </div>
     )
