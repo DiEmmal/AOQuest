@@ -1,4 +1,4 @@
-import { Link, Outlet } from "react-router"
+import { Outlet } from "react-router"
 
 interface Props {
   title: string;
@@ -13,7 +13,7 @@ export const AppLayout = ({ title }: Props) => {
           <span className="text-lg font-semibold tracking-tight">{title}</span>
 
           <nav className="flex gap-4 text-sm text-indigo-200">
-            {/* <NavLink to="/">Inicio</NavLink> */}
+            {/* <NavLink to="/">Home</NavLink> */}
           </nav>
         </div>
       </header>

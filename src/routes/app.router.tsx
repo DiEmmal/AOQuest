@@ -5,7 +5,7 @@ import { HomePage } from "../home/HomePage";
 export const AppRouter = createBrowserRouter([
   {
     path: "/",
-    element: <AppLayout title="Survey App"/>,
+    element: <AppLayout title="AOQuest"/>,
     children: [
       {
         index: true,
